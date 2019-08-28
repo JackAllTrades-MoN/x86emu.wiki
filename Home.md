@@ -4,3 +4,7 @@ https://qiita.com/TakedaHiromasa/items/371503c48ac33237a859
 
 ## Emulator
 https://www.yui.ne.jp/np2/
+
+## CPU reference manuals
+intel 80286
+http://bitsavers.trailing-edge.com/components/intel/80286/210498-005_80286_and_80287_Programmers_Reference_Manual_1987.pdf
